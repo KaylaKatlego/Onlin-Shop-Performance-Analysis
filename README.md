@@ -12,12 +12,17 @@ Monthly revenue was broadly stable in 2024 and 2025, then fell from 107,851.00 i
 Headphones led product revenue, while notebooks sold the most units. Electronics led category revenue, while accessories sold the most units.
 Tehran and the Regular customer segment led their respective revenue rankings.
 Average units per order stayed close to 1.9 across discount levels, while average order value was 74.59 at 0% and 56.13 at 30%.
+
 Recommendations
 Investigate the decline in completed and paid orders from February 2026.
 Test larger discounts on selected products before expanding them, and track both order volumes and average order value.
 Start the payment-failure review with Gateway, which accounted for 920 of the 1,924 failures in the cleaned analysis.
+
 Project deliverables
+
 Project plan: one-page overview of the scope, workflow and checks.
+
 Databricks notebook: data cleaning, joins and calculations for the six business questions.
 Dashboard PDF: KPI cards, charts, discount comparison and recommendations.
+
 Author: Katlego Leroala
